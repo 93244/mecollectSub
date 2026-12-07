@@ -821,6 +821,7 @@ clash订阅:
 - https://nodebuf.com/node-sub/a5ae81e88a4d8230721c1331eab3a59e928f7e30f389d16c93d25edb745e2359/mihomo
 - https://nodebuf.com/node-sub/a8f2abcc7e11a77f891ab426bb0db5f9356f381385325b1b792320cbe45ee6ac/mihomo
 - https://nodebuf.com/node-sub/ae41fafc12c289f235df5ffcab496d7165d77adb279cd2cf8fa820f70b3af984/mihomo
+- https://nodebuf.com/node-sub/bb33f58eb8d99e74f624dc615c3e8bf9047d5230f39f69230199e0659a0a68c8/mihomo
 - https://nodebuf.com/node-sub/be91b347451d75687ca8b9ca59a58cacb223821d80ae87b2b526743967bd4306/mihomo
 - https://nodebuf.com/node-sub/c0582513cc5660794fcdec21027fab130a617c01c79e56061d44ea610effb206/mihomo
 - https://nodebuf.com/node-sub/c1e3d24ad9fd5f9b6463b878d4b31ffd5d894e98e6f5d6ddca90ea85d22fd8e1/mihomo
@@ -3924,13 +3925,18 @@ v2订阅:
 - 可用流量:1024.0 GB                    https://guolicheng.cfd/api/v1/client/subscribe?token=96a35a4d5c8bd511c52cbfa1bf3f9f5c&amp;flag=meta
 - 可用流量:1024.0 GB                    https://guolicheng.cfd/api/v1/client/subscribe?token=ef6515bb0da83bcdc986f9d046ef72ef
 - 可用流量:102400.0 GB                    https://11kk.netlify.app/.netlify/functions/sub?id=1#1kk.netlify.app
-- 可用流量:108.56 GB                    http://36.133.43.24:8081/sub/api/subscribe?token=f6f3bc9bdb1a4f9a062b2d7bd9fd9df7
-- 可用流量:114.9 GB                    http://36.133.43.24:8081/sub/api/subscribe?token=0ed824c7bab5b44b946128afbc9a7128
-- 可用流量:129.36 GB                    http://36.133.43.24:8081/sub/api/subscribe?token=27d032a522be7f13b084de12080cc4a0
+- 可用流量:104.21 GB                    http://36.133.43.24:8081/sub/api/subscribe?token=f6f3bc9bdb1a4f9a062b2d7bd9fd9df7
+- 可用流量:111.83 GB                    http://36.133.43.24:8081/sub/api/subscribe?token=0ed824c7bab5b44b946128afbc9a7128
+- 可用流量:128.66 GB                    http://36.133.43.24:8081/sub/api/subscribe?token=27d032a522be7f13b084de12080cc4a0
 - 可用流量:1316.3 GB                    https://platform.djjc.cfd/api/v1/client/subscribe?token=78e9584e3441954bea5ac3d00a43b27d&amp;flag=meta
 - 可用流量:1436.0 GB                    https://repzt3P1yq.qinyues4.cc/b9a2764314df60c151fbd511f37a1b82
 - 可用流量:1463.0 GB                    https://srfux4zuwq.qinyues4.cc/5ef430af5b56abc014330269fd045864
-- 可用流量:1652.32 GB                    https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
+- 可用流量:1586.94 GB                    https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
+- 可用流量:16230.65 GB                    https://test.989819.xyz/firewall
+- 可用流量:16232.08 GB                    https://fm3.pages.dev/fa888888
+- 可用流量:16395.91 GB                    https://mianfei-73q.pages.dev/sub?token=4b4c92ad1efc1da29b9875eda9f90caa
+- 可用流量:16418.04 GB                    https://btxst.eu.cc/sub?token=1fb3e82d731ba1493627e9ad7a53e49b
+- 可用流量:16423.49 GB                    https://ldgb.pages.dev/sub?token=5238141bc3daa773b225209767b9fb2c
 - 可用流量:1707.44 GB                    https://ymjc.cfd/api/v1/client/subscribe?token=c059e92bab1fbb45334f987a38dd2772
 - 可用流量:171798681.75 GB                    https://bujidao.cc/sub?key=XOfnIze0b27ESmztFIuLkfwF4XHZ7qSA
 - 可用流量:171798681.78 GB                    https://bujidao.cc/sub?key=vt8Qlku9OczyJt6JI1Eqb6ZeQlgehqEo
@@ -3952,40 +3958,43 @@ v2订阅:
 - 可用流量:200.0 GB                    https://login.djjc.cfd/api/v1/client/subscribe?token=1985a874094a351ce0fcb05ac255c100
 - 可用流量:200.0 GB                    https://login.djjc.cfd/api/v1/client/subscribe?token=7e9be9daa6c53871645227a10e53c26f
 - 可用流量:2048.0 GB                    https://api.valconfig.com/sub/?access_key=2e7ecfe5bc1d8a0bbc4366b3d699829e
-- 可用流量:217.55 GB                    https://a.flyintpro03.com/api/v1/client/subscribe?token=fcfdb32b42e8a91b94b853f6e266a028
+- 可用流量:205.28 GB                    https://a.flyintpro03.com/api/v1/client/subscribe?token=fcfdb32b42e8a91b94b853f6e266a028
+- 可用流量:2176.44 GB                    https://ys.jiedianxielou.workers.dev/
+- 可用流量:227328.0 GB                    https://jikun.zmxoo.xyz/subapi?token=free_pzNwlzF2GJyVnQC&amp;placeholder=xijinping8964
 - 可用流量:255.96 GB                    https://dash.knjc.cfd/api/v1/client/subscribe?token=afd495d63543e853e8c4ef408b5f5b5c
-- 可用流量:286.44 GB                    https://ys.jiedianxielou.workers.dev/
 - 可用流量:291.9 GB                    https://jsjc.cfd/api/v1/client/subscribe?token=3fec5e3f0a6b55da227778b2616c3f86
 - 可用流量:300.0 GB                    http://store.mmins.top/api/v3/client/018d74e5e972a6d4a616f906fc8ca5f2
 - 可用流量:301.0 GB                    https://sub3.7878787878.top/api/v1/client/subscribe?token=6503784ef836827b00f86dec46210cbd
-- 可用流量:322.92 GB                    http://sub02.koolink.eu.org/api/v1/client/subscribe?token=a4b962e4f6f84b54ba5e71869cef7033
-- 可用流量:3481.72 GB                    https://ldgb.pages.dev/sub?token=5238141bc3daa773b225209767b9fb2c
-- 可用流量:3481.73 GB                    https://fm3.pages.dev/fa888888
-- 可用流量:3588.05 GB                    https://btxst.eu.cc/sub?token=1fb3e82d731ba1493627e9ad7a53e49b
-- 可用流量:3645.46 GB                    https://mianfei-73q.pages.dev/sub?token=4b4c92ad1efc1da29b9875eda9f90caa
+- 可用流量:3033671.7 GB                    https://mar.bbc.xx.kg/
+- 可用流量:310.53 GB                    https://ys.jiedianxielou.workers.dev:443
+- 可用流量:322.9 GB                    http://sub02.koolink.eu.org/api/v1/client/subscribe?token=a4b962e4f6f84b54ba5e71869cef7033
+- 可用流量:346.78 GB                    https://sub.fugui.lol/dafudagui?token=748c1d10ced44dbf294b473e3baeab2b
+- 可用流量:356.7 GB                    https://sub.fugui.lol/dafudagui?token=61135fa027f9ef10f4bfd667b64a4fea
 - 可用流量:38.27 GB                    https://wylztxfq.qjty1.buzz/api/v2/user/token/308e6ee53eee87937f3a8c5c61b09b5c
-- 可用流量:386.15 GB                    https://sub.fugui.lol/dafudagui?token=61135fa027f9ef10f4bfd667b64a4fea
-- 可用流量:393.95 GB                    https://sub.fugui.lol/dafudagui?token=748c1d10ced44dbf294b473e3baeab2b
 - 可用流量:3991.81 GB                    https://dash.djjc.cfd/api/v1/client/subscribe?token=c1c0bd4752d4ea34e82064a8469ce72f
 - 可用流量:4.27 GB                    https://sub.harnesscom.com/sub/djMsMTQxOSwxNzkyNDM1NzA0.Qag6Z4rHzlMDHmbPm6HMxt74qHKkYKyrMJgDpzowuWs
-- 可用流量:40.81 GB                    https://fjc.best/apiid7061f25e01487902e46ad1a94877f94f
-- 可用流量:43.54 GB                    https://balesp.com/NB4tT/BaoIA/chr#+86-13969758283
-- 可用流量:43.57 GB                    https://fjc.best/apiid9e430cab5c7eaa0e2d82955244388d68
-- 可用流量:430.48 GB                    https://ys.jiedianxielou.workers.dev:443
-- 可用流量:47.34 GB                    https://mlshu.com/api/v1/client/subscribe?token=91c870a429ecb3849ce8f6fd87336357
+- 可用流量:40.58 GB                    https://fjc.best/apiid7061f25e01487902e46ad1a94877f94f
+- 可用流量:43.28 GB                    https://balesp.com/NB4tT/BaoIA/chr#+86-13969758283
+- 可用流量:43.55 GB                    https://fjc.best/apiid9e430cab5c7eaa0e2d82955244388d68
+- 可用流量:47.25 GB                    https://mlshu.com/api/v1/client/subscribe?token=91c870a429ecb3849ce8f6fd87336357
+- 可用流量:476.95 GB                    https://996.fugui.lol/dafudagui?token=1d3c07eca978a3889ae168d657a0dcf9
 - 可用流量:5.08 GB                    https://s361775d8f8.62960722.cc/UOhhFBXqmFd5KFnnrpSi5v02oWAQ/djEsNDU4NywxNzk1NzQ3NDQ5.Cl3HZhJypo-cRzahBScV9Xyqmc0cVAyj0LlIzCcj-Nw
 - 可用流量:50.0 GB                    https://app.nextvpn.xyz/api/sub/8d8a8543312c9b11b32d169869fa84221a42184a
 - 可用流量:50.0 GB                    https://app.nextvpn.xyz/api/sub/b265ff5d5172a25b2f6eadbfac154e4991006054
 - 可用流量:50.0 GB                    https://app.nextvpn.xyz/api/sub/c0ea398d509d1536367199a64cd5828101f975eb
+- 可用流量:500.0 GB                    https://s0hjw1.doggygosubs.com:8443/api/v1/client/5d505ec3bed387c542fe37b4558dd927
+- 可用流量:5004687.58 GB                    https://mar.bbc.xx.kg/?b64
 - 可用流量:511.42 GB                    https://xn--9kqs1lo79d.cc/api/v1/chuixue?token=ca2a157a392883ad16f6fa763daa9c53
-- 可用流量:57.9 GB                    https://gwjvmthr.qjty1.buzz/api/v2/user/token/ed8341acf3999aef2d58640c9405b099
+- 可用流量:57.89 GB                    https://gwjvmthr.qjty1.buzz/api/v2/user/token/ed8341acf3999aef2d58640c9405b099
 - 可用流量:576.95 GB                    https://dash.djjc.cfd/api/v1/client/subscribe?token=2c22e0ff0a5bf92f0d2a8d2b28f8c563
 - 可用流量:60.0 GB                    https://mhxwfgsl.qjty1.buzz/api/v2/user/token/bd4946f594c2997bad3602142c69f1c0
 - 可用流量:60.0 GB                    https://tmrcfylw.qjty1.buzz/api/v2/user/token/494d13a95d4ca330a25b1e82f95bacb2
 - 可用流量:60.0 GB                    https://zkjrvbxy.qjty1.buzz/api/v2/user/token/e53732f31dea01ee1353f99d89d52e34
-- 可用流量:627.15 GB                    https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a
-- 可用流量:627.25 GB                    https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a&amp;flag=shadowrocket
+- 可用流量:607.96 GB                    https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a
+- 可用流量:607.96 GB                    https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a&amp;flag=shadowrocket
+- 可用流量:6181283.15 GB                    https://mar.bbc.xx.kg/?b64############https://app.mitce.net/?sid=921421&amp;token=srvmxarf#2026.10.23-00:00:00
 - 可用流量:649.81 GB                    https://gates.djjc.cfd/api/v1/client/subscribe?token=2a6942998f33b7db181b9e7340f590de
+- 可用流量:6900859.99 GB                    https://mar.bbc.xx.kg/?sub
 - 可用流量:704.7 GB                    https://yfjc.xyz/api/v1/client/subscribe?token=f3a0db6cd51c72ca8927124d4cc6721b
 - 可用流量:707.0 GB                    https://yi2gmw3ns8.qinyues4.cc/a11e22865782df21f052be69c2148265
 - 可用流量:707.0 GB                    https://yi2gmw3ns8.qinyues4.cc/a11e22865782df21f052be69c2148265#AVToday.io
@@ -3996,6 +4005,7 @@ v2订阅:
 - 可用流量:807.46 GB                    https://yfjc.xyz/api/v1/client/subscribe?token=f9e708c3557447c67ac9a09541032cc9
 - 可用流量:8784.72 GB                    https://f.winniezz.top/raw/kcdQr441?dl=1
 - 可用流量:881.93 GB                    https://login.yfjc.xyz/api/v1/client/subscribe?token=922f5c4b744f0a0b259eb365adc3e54e
+- 可用流量:9216.0 GB                    https://xiaokun.zmxoo.xyz/subapi?token=free_HhkBIb1BBfhOfqN&amp;placeholder=xijinping8964
 - 可用流量:931135060.6 GB                    https://xship.top/v1/subscribe?starlink=ZIXQa-7pg0vPahuyi8bABhob
 - 可用流量:931135337.33 GB                    https://xship.top/v1/subscribe?starlink=6KxKJp_Lrv6V1_zFRrvHXi41
 - 可用流量:931135345.76 GB                    https://xship.top/v1/subscribe?starlink=dqxLsBV3LitAt8Jwux5IRn7m
@@ -4027,7 +4037,7 @@ v2订阅:
 - 可用流量:971.14 GB                    https://liangxin.xyz/api/v1/liangxin?OwO=aae9213c838c6fbebf28153b53f73e6a
 - 可用流量:99011.34 GB                    https://www.youzizi.top/kipfel/v1?token=2b63b62fc7fd2838c7addf52fe52dc48
 - 可用流量:996.4 GB                    https://NcLAhc.subxly.cfd:8443/api/v1/client/e5af9bc2d642948f3a0ee39d4a86a5d8
-- 可用流量:998.09 GB                    https://JpjfL54G.subxly.cfd:8443/api/v1/client/b392e94d30c17cce9c52403c42b6a07d
+- 可用流量:998.08 GB                    https://JpjfL54G.subxly.cfd:8443/api/v1/client/b392e94d30c17cce9c52403c42b6a07d
 - 可用流量:999.77 GB                    https://dlo3va.subxly.cfd:8443/api/v1/client/7f5c3ddd47101726d8ed275ca95b2621
 - 可用流量:9999999.0 GB                    https://www.xn--kivt58h.lol/s/a55ca516c9ef4234ab53e384e69a2456
 机场订阅:
@@ -5015,6 +5025,7 @@ v2订阅:
 - https://9770f00d98e.bigbigwatermelon.com/s?token=99b43f240358da24351b754c50bfa4ab
 - https://97893-2-34-333-9-ioikkd.xswl-fff.com/xswl96njd83jd83/3f4ee53bff3049abe057169b4251c3c3
 - https://97893-2-34-333-9-ioikkd.xswl-fff.com/xswl96njd83jd83/3f4ee53bff3049abe057169b4251c3c3#
+- https://996.fugui.lol/dafudagui?token=1d3c07eca978a3889ae168d657a0dcf9
 - https://9999.552007666.xyz/90910b23-988a-4c12-912b-44f28f1cd6ab?sub
 - https://99ding.men/api/v1/client/subscribe?token=e756c8c4234cb0650e59f78c45fcf5f4
 - https://9bd4028e.ghelper.me/subs/clash/e64615699bd4028e7ed0e1b6e7eb9655
@@ -7097,6 +7108,7 @@ v2订阅:
 - https://jikun.zmxoo.xyz/subapi?token=free_k9R3vM7xP2nW8qL&amp;placeholder=xijinping250dashabi
 - https://jikun.zmxoo.xyz/subapi?token=free_m8K4vP2xR9nQ5wJ&amp;placeholder=EndPresidentXi&#39;sGovmentPower
 - https://jikun.zmxoo.xyz/subapi?token=free_m8K4vP2xR9nQ5wJ&amp;placeholder=EndPresidentXisGovmentPower
+- https://jikun.zmxoo.xyz/subapi?token=free_pzNwlzF2GJyVnQC&amp;placeholder=xijinping8964
 - https://jikun.zmxoo.xyz/subapi?token=free_uVybl5ShH6XetW9&amp;placeholder=END_Xi&#39;S_govment_POWER
 - https://jikun.zmxoo.xyz/subapi?token=free_uVybl5ShH6XetW9&amp;placeholder=END_XiS_govment_POWER
 - https://jikun.zmxoo.xyz/subapi?token=free_x9K2mP7qR4vN8wL&amp;placeholder=WeChat:chenxing1704
@@ -10581,6 +10593,7 @@ v2订阅:
 - https://xiaokun.zmxoo.xyz/subapi?token=free_F7OhV0FJv2QeQAT&amp;placeholder=1&amp;placeholder=2&amp;placeholder=3
 - https://xiaokun.zmxoo.xyz/subapi?token=free_Fb0SLiFTcvcBA4M&amp;placeholder=xijinpingdashabi
 - https://xiaokun.zmxoo.xyz/subapi?token=free_H9w4xCYpkLtf5OT&amp;placeholder=8964cpcsb
+- https://xiaokun.zmxoo.xyz/subapi?token=free_HhkBIb1BBfhOfqN&amp;placeholder=xijinping8964
 - https://xiaokun.zmxoo.xyz/subapi?token=free_KjVlgze9jAEg5Wq&amp;placeholder=1
 - https://xiaokun.zmxoo.xyz/subapi?token=free_KjVlgze9jAEg5Wq&amp;placeholder=1&amp;placeholder=2&amp;placeholder=3
 - https://xiaokun.zmxoo.xyz/subapi?token=free_N9p3YcT6DHwl8GP&amp;placeholder=xijinpingdasabi
