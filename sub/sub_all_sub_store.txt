@@ -1,16 +1,17 @@
 -- play_list --
 
 
+https://freesocks.org/api/v1/sub/564a2d3519250a4cf7916ff3db4cb9f2
 http://38.54.50.246:10002/
 https://ninjasub.com/link/9noSSheK3HL0mSCW?clash=1
 https://ninjasub.com/link/XuJjIoZPaC1puYCe?clash=1
 https://ninjasub.com/link/b1UjtCoAZeyyCFqE?clash=1
 https://ninjasub.com/link/b1UjtCoAZeyyCFqE?sub=1
 https://ninjasub.com/link/nAqdaBJ1DAkWJrXq?clash=1
-https://83232441.xyz/sub/425d71f6-5c81-4ccc-829d-ab278118b170
 https://home.liukun.com:8443/Projects/Aggregator/api/subscribe?clash=1
 https://sub-1-ry.top/token/v1.pGGUbOy6d6FSjZxq.rCgkUDMD-U_1-L46JlwR7EJWaXXlG2XYpQUS3NhW392xUORtJ-9zU78C7wjl2LnQwG9eCIx2C5Wen3eYk13eZQbZvjmc8o3CV8mUJQj09e8Dx_8EuzFfZ4BgPxG3vg
 https://sub.murphyweb.site/game/hot/?token=3e8bb21be2e7851ca79ff48a29b22ebc
+https://JpjfL54G.subxly.cfd:8443/api/v1/client/b392e94d30c17cce9c52403c42b6a07d
 https://app.sskw.me/api/v1/client/subscribe?token=49dca7f084e24bcb1d543c322e0754c6
 https://app.sskw.me/api/v1/client/subscribe?token=96891db554569c49f2c7c262d0c3f74f
 https://app.sskw.me/api/v1/client/subscribe?token=aa5105e79a1509819503158cc9bcfa97
@@ -20,6 +21,8 @@ https://kuaiqiangshou.xyz/api/v1/client/subscribe?token=c9bfec5b1ac2276f2a31b4ed
 http://hkgoin.jyounet.com
 https://sub.femboy.us.ci/?url=freenodes
 https://sub.femboy.us.ci/?url=freenodes#tg#tg://webproxy?server=tg.noos.eu.cc&amp;secret=80664137832346567966628550109410
+https://node.piaomiaoxu.xyz/ncjdsak/01bd6b7f183c7c81df6a78b99d0f575a
+https://node.piaomiaoxu.xyz/ncjdsak/01bd6b7f183c7c81df6a78b99d0f575a#AVToday.io
 http://sub.158361.xyz
 http://sub.158361.xyz/
 http://sub.158361.xyz/aff
@@ -30,12 +33,7 @@ https://guolicheng.cfd/api/v1/client/subscribe?token=96a35a4d5c8bd511c52cbfa1bf3
 https://guolicheng.cfd/api/v1/client/subscribe?token=96a35a4d5c8bd511c52cbfa1bf3f9f5c&amp;flag=meta
 https://guolicheng.cfd/api/v1/client/subscribe?token=ef6515bb0da83bcdc986f9d046ef72ef
 https://11kk.netlify.app/.netlify/functions/sub?id=1#1kk.netlify.app
-https://mianfei-73q.pages.dev/sub?token=4b4c92ad1efc1da29b9875eda9f90caa
-https://fm3.pages.dev/fa888888
-https://btxst.eu.cc/sub?token=1fb3e82d731ba1493627e9ad7a53e49b
-https://ldgb.pages.dev/sub?token=5238141bc3daa773b225209767b9fb2c
-https://test.989819.xyz/firewall
-https://ys.jiedianxielou.workers.dev:443
+https://ys.jiedianxielou.workers.dev/
 https://platform.djjc.cfd/api/v1/client/subscribe?token=78e9584e3441954bea5ac3d00a43b27d&amp;flag=meta
 http://36.133.43.24:8081/sub/api/subscribe?token=5891d7bdc47a50951fdf0c5f5652048e
 http://36.133.43.24:8081/sub/api/subscribe?token=298cb35e1db1b5ddaea6e91f30fe41d5
@@ -50,7 +48,10 @@ https://djjc.cfd/api/v1/client/subscribe?token=01fb9d2fc294a0a85e9ba284e431f9b0
 https://jsjc.cfd/api/v1/client/subscribe?token=47937e14f4a8d142f73ce62fdcabc8d7
 https://xship.top/v1/subscribe?starlink=pro@RlFZf-Cmo0Yu2xIh80mlDXg5
 https://upm8kfu.nicecloud.win:8443/api/v1/client/94f3e7ac7da08180825a80a9ec3ea849
+https://btxst.eu.cc/sub?token=1fb3e82d731ba1493627e9ad7a53e49b
 https://KsaRW.subxly.cfd:8443/api/v1/client/97b303ea063f41ee810fe0e78691aadb
+https://ys.jiedianxielou.workers.dev:443
+https://ldgb.pages.dev/sub?token=5238141bc3daa773b225209767b9fb2c
 https://GYKXQd.nicecloud.win:8443/api/v1/client/ba9afb03f303b578e1f72ce54c432546
 https://sub.harnesscom.com/sub/djMsMTQyMCwxNzkyNDM1NzA1.OhmkbgpR_hiv_6lto6ImYwlPOXndIi-YhgVSHSX7u78
 https://dash.djjc.cfd/api/v1/client/subscribe?token=dafad1181ebfcc83ba7a50a2de798474
@@ -62,20 +63,21 @@ https://jsjc.cfd/api/v1/client/subscribe?token=ea26d45de3c8208c5c5ba38cd312e7f9
 https://login.djjc.cfd/api/v1/client/subscribe?token=1985a874094a351ce0fcb05ac255c100
 https://login.djjc.cfd/api/v1/client/subscribe?token=7e9be9daa6c53871645227a10e53c26f
 https://api.valconfig.com/sub/?access_key=2e7ecfe5bc1d8a0bbc4366b3d699829e
-https://jikun.zmxoo.xyz/subapi?token=free_vP5o7xtiiLudiP1&amp;placeholder=xijinping8964
+https://mianfei-73q.pages.dev/sub?token=4b4c92ad1efc1da29b9875eda9f90caa
+https://fm3.pages.dev/fa888888
+https://test.989819.xyz/firewall
 https://dash.knjc.cfd/api/v1/client/subscribe?token=afd495d63543e853e8c4ef408b5f5b5c
 https://mlshu.com/api/v1/client/subscribe?token=013d13ca43f6be1f279ab2a6133aad7b
 https://mlshu.top/s/013d13ca43f6be1f279ab2a6133aad7b
 https://jsjc.cfd/api/v1/client/subscribe?token=3fec5e3f0a6b55da227778b2616c3f86
 http://store.mmins.top/api/v3/client/018d74e5e972a6d4a616f906fc8ca5f2
 https://sub3.7878787878.top/api/v1/client/subscribe?token=6503784ef836827b00f86dec46210cbd
-https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
 https://mlshu.com/api/v1/client/subscribe?token=91c870a429ecb3849ce8f6fd87336357
+https://a.flyintpro03.com/api/v1/client/subscribe?token=fcfdb32b42e8a91b94b853f6e266a028
+https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a
+https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a&amp;flag=shadowrocket
 https://dash.djjc.cfd/api/v1/client/subscribe?token=c1c0bd4752d4ea34e82064a8469ce72f
 https://sub.harnesscom.com/sub/djMsMTQxOSwxNzkyNDM1NzA0.Qag6Z4rHzlMDHmbPm6HMxt74qHKkYKyrMJgDpzowuWs
-https://a.flyintpro03.com/api/v1/client/subscribe?token=fcfdb32b42e8a91b94b853f6e266a028
-https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a&amp;flag=shadowrocket
-https://nano.nachoneko.cn/api/v1/client/subscribe?token=8302339a3bcd3e745beee243cc726e9a
 https://balesp.com/NB4tT/BaoIA/chr#+86-13969758283
 https://s361775d8f8.62960722.cc/UOhhFBXqmFd5KFnnrpSi5v02oWAQ/djEsNDU4NywxNzk1NzQ3NDQ5.Cl3HZhJypo-cRzahBScV9Xyqmc0cVAyj0LlIzCcj-Nw
 https://app.nextvpn.xyz/api/sub/8d8a8543312c9b11b32d169869fa84221a42184a
@@ -83,11 +85,13 @@ https://app.nextvpn.xyz/api/sub/b265ff5d5172a25b2f6eadbfac154e4991006054
 https://app.nextvpn.xyz/api/sub/c0ea398d509d1536367199a64cd5828101f975eb
 https://s0hjw1.doggygosubs.com:8443/api/v1/client/5d505ec3bed387c542fe37b4558dd927
 https://xn--9kqs1lo79d.cc/api/v1/chuixue?token=ca2a157a392883ad16f6fa763daa9c53
+https://mc.jiedianxielou.workers.dev/api/v1/client/subscribe?token=22a82bc9a50b426b944bdeca4c4c2168
+http://sub02.koolink.eu.org/api/v1/client/subscribe?token=7131c2a9ded2e9e5ccd193104000e419
 https://gwjvmthr.qjty1.buzz/api/v2/user/token/ed8341acf3999aef2d58640c9405b099
+https://45.192.197.130:54265/moom/sn-xonsa/iushew974hw/detail.html/f10733f4c4ebd80d86e42dec7883e47e
 https://zkjrvbxy.qjty1.buzz/api/v2/user/token/e53732f31dea01ee1353f99d89d52e34
 https://dash.djjc.cfd/api/v1/client/subscribe?token=2c22e0ff0a5bf92f0d2a8d2b28f8c563
 https://wylztxfq.qjty1.buzz/api/v2/user/token/308e6ee53eee87937f3a8c5c61b09b5c
-http://sub02.koolink.eu.org/api/v1/client/subscribe?token=7131c2a9ded2e9e5ccd193104000e419
 https://mhxwfgsl.qjty1.buzz/api/v2/user/token/bd4946f594c2997bad3602142c69f1c0
 https://tmrcfylw.qjty1.buzz/api/v2/user/token/494d13a95d4ca330a25b1e82f95bacb2
 https://gates.djjc.cfd/api/v1/client/subscribe?token=2a6942998f33b7db181b9e7340f590de
@@ -98,12 +102,10 @@ https://guolicheng.cfd/api/v1/client/subscribe?token=b974e5e2315b0a53eadf36df6e0
 https://dash.yfjc.xyz/api/v1/client/subscribe?token=f8cad55ff2641b4bef58453690f1c771
 https://honkai.srcloud.art/s/aa29b3aed67eec96792e905408e1e8c0
 https://yfjc.xyz/api/v1/client/subscribe?token=f9e708c3557447c67ac9a09541032cc9
-https://ys.jiedianxielou.workers.dev/
 https://api.baibaizy.cv/706e4a25c38bc9cf9113599a084f112e
-https://45.192.197.130:54265/moom/sn-xonsa/iushew974hw/detail.html/f10733f4c4ebd80d86e42dec7883e47e
+https://getinfo.bigwatermelon.org/api/v1/client/subscribe?token=239bf6f70499ff0f80ca081f0a831d04
 https://f.winniezz.top/raw/kcdQr441?dl=1
 https://api.baibaizy.cv/05f2193837055732dfe1d6ff2c7f00f7
-https://getinfo.bigwatermelon.org/api/v1/client/subscribe?token=239bf6f70499ff0f80ca081f0a831d04
 https://7777699.xyz/api/v1/owo?OwO=791a2de1600dfbf2157b196dcf7a716a
 https://login.yfjc.xyz/api/v1/client/subscribe?token=922f5c4b744f0a0b259eb365adc3e54e
 https://f.bbydy.org/api/bby/client/subscribe?token=b0ebb5f672cc82260ff17f838bbd3b11
@@ -143,6 +145,7 @@ https://getinfo.bigwatermelon.org/s?token=70fd57dcf823931c4a6cd5909421711d
 https://getinfo.bigwatermelon.org/s?token=d6ffddb3abf6fcf9288dc26937156397
 https://getinfo.bigbigwatermelon.com/s?token=1b608d750ff4c32f05303c383043c03d
 https://getinfo.bigbigwatermelon.com/s?token=46a05a9cca3d964ba59c8549d9259904
+https://link.dingyueapi.net/api/v1/client/subscribe?token=d48ddf2be8b20e35ef12ad82cecfe8d9
 https://getinfo.bigwatermelon.org/api/v1/client/subscribe?token=09d09540cc33b58f29a55a0fe686d6a6
 https://9770f00d98e.bigbigwatermelon.com/s?token=74e66d036240a6331addc9fcd21ec201
 https://getinfo.bigwatermelon.org/api/v1/client/subscribe?token=f5bc22005796dfccb69d10bec1e1f8f2
@@ -151,16 +154,15 @@ https://base64.bigwatermelon.org/api/v1/client/subscribe?token=62c5f829cb72c86a6
 https://getinfo.bigwatermelon.org/api/v1/client/subscribe?token=23cd13c2f546ef65d484dfb5fc70a03c
 https://base64.bigwatermelon.org/api/v1/client/subscribe?token=232e5ebac1ee2506b51c049c2b8caad3
 https://NcLAhc.subxly.cfd:8443/api/v1/client/e5af9bc2d642948f3a0ee39d4a86a5d8
-https://JpjfL54G.subxly.cfd:8443/api/v1/client/b392e94d30c17cce9c52403c42b6a07d
 https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=3
 https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=3#
-https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=3#@yuzhenb888#
 https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=3#AV
-https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=3vpn.yuzhe.cc.cd
 https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=3vpn.yuzhe.cc.cd#
-https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=TG.proxyshareCN
 https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=TG_proxyshareCN
 https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=avtoday.io
+https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=3#@yuzhenb888#
+https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=3vpn.yuzhe.cc.cd
+https://36071.subnodejs-chai.com/ssp/xiaochai/link/IQizOAWXnxrtRHmN?clash=TG.proxyshareCN
 https://dlo3va.subxly.cfd:8443/api/v1/client/7f5c3ddd47101726d8ed275ca95b2621
 https://www.xn--kivt58h.lol/s/a55ca516c9ef4234ab53e384e69a2456
 
